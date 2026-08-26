@@ -1,15 +1,18 @@
-from fastapi import FastAPI, Depends
+from fastapi import FastAPI, Depends, HTTPException
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
 from app.database import SessionLocal, engine
 from app.models import Base, Report
 
+
 app = FastAPI(
     title="SIH SIF Safety Intelligence API",
     version="0.1.0",
 )
+
 Base.metadata.create_all(bind=engine)
+
 
 class SafetyReport(BaseModel):
     report_id: str
@@ -53,3 +56,33 @@ def create_report(
         "message": "Report saved successfully",
         "report": report
     }
+
+
+@app.get("/reports")
+def get_reports(db: Session = Depends(get_db)):
+    reports = db.query(Report).all()
+
+    return {
+        "count": len(reports),
+        "reports": reports
+    }
+
+
+@app.get("/reports/{report_id}")
+def get_report(
+    report_id: str,
+    db: Session = Depends(get_db)
+):
+    report = (
+        db.query(Report)
+        .filter(Report.report_id == report_id)
+        .first()
+    )
+
+    if not report:
+        raise HTTPException(
+            status_code=404,
+            detail="Report not found"
+        )
+
+    return report
