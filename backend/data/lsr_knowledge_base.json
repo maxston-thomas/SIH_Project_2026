@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Bypassing Safety Controls",
+    "description": "Obtain authorisation before overriding or disabling safety controls. Understand and use safety-critical equipment and procedures. Obtain authorisation before disabling or overriding safety equipment, deviating from procedures, or crossing a barrier."
+  },
+  {
+    "name": "Confined Space",
+    "description": "Obtain authorisation before entering a confined space. Confirm energy sources are isolated, atmosphere has been tested and monitored, check and use breathing apparatus when required, confirm attendant standing by, rescue plan in place, and obtain authorisation to enter."
+  },
+  {
+    "name": "Driving",
+    "description": "Follow safe driving rules. Always wear a seatbelt, do not exceed speed limits, reduce speed for road conditions, do not use phones or operate devices while driving, remain fit and alert, and follow journey management requirements."
+  },
+  {
+    "name": "Energy Isolation",
+    "description": "Verify isolation and zero energy before work begins. Identify all energy sources, confirm hazardous energy sources have been isolated, locked, and tagged, and check for zero residual or stored energy."
+  },
+  {
+    "name": "Hot Work",
+    "description": "Control flammables and ignition sources. Identify and control ignition sources, confirm flammable material is removed or isolated before hot work, obtain authorisation, and ensure gas testing is completed and monitored continually in hazardous areas."
+  },
+  {
+    "name": "Line of Fire",
+    "description": "Keep yourself and others out of the line of fire. Position yourself to avoid moving objects, vehicles, pressure releases, and dropped objects. Establish and obey barriers and exclusion zones, and secure loose objects."
+  },
+  {
+    "name": "Safe Mechanical Lifting",
+    "description": "Plan lifting operations and control the area. Confirm equipment and load have been inspected and are fit for purpose, operate equipment only when qualified, establish and obey barriers/exclusion zones, and never walk under a suspended load."
+  },
+  {
+    "name": "Work Authorisation",
+    "description": "Work with a valid permit when required. Confirm if a permit is required, ensure authorisation to perform work, understand the permit, confirm hazards are controlled and safe to start, and stop/reassess if conditions change."
+  },
+  {
+    "name": "Working at Height",
+    "description": "Protect yourself against a fall when working at height. Inspect fall protection equipment before use, secure tools and work materials to prevent dropped objects, and tie off 100% to approved anchor points while outside a protected area."
+  }
+]

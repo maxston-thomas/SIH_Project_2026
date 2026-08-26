@@ -1,0 +1,28 @@
+# Environment & Credentials
+.env
+*.env
+*.env.*
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend Build & Dependencies
+node_modules/
+dist/
+build/
+
+# IDE / OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
