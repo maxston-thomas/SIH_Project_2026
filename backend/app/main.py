@@ -2,15 +2,14 @@ from fastapi import FastAPI, Depends
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
-from app.database import SessionLocal
-from app.models import Report
-
+from app.database import SessionLocal, engine
+from app.models import Base, Report
 
 app = FastAPI(
     title="SIH SIF Safety Intelligence API",
     version="0.1.0",
 )
-
+Base.metadata.create_all(bind=engine)
 
 class SafetyReport(BaseModel):
     report_id: str
