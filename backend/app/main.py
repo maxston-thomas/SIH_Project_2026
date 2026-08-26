@@ -9,6 +9,7 @@ from app.database import SessionLocal, engine
 from app.models import Base, Report
 from app.services.analysis_service import analyze_report
 
+
 app = FastAPI(
     title="SIH SIF Safety Intelligence API",
     version="0.2.0",
